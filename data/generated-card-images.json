@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "dacia-sandero-black",
+    "localPath": "public/cars/generated/dacia-sandero-black.webp",
+    "bytes": 45344,
+    "publicId": "joua-cars/generated-cards/dacia-sandero-black",
+    "url": "https://res.cloudinary.com/tz3kpdsx/image/upload/v1795799855/joua-cars/generated-cards/dacia-sandero-black.webp",
+    "width": 1400,
+    "height": 700
+  },
+  {
+    "slug": "dacia-logan-white",
+    "localPath": "public/cars/generated/dacia-logan-white.webp",
+    "bytes": 48192,
+    "publicId": "joua-cars/generated-cards/dacia-logan-white",
+    "url": "https://res.cloudinary.com/tz3kpdsx/image/upload/v1795799856/joua-cars/generated-cards/dacia-logan-white.webp",
+    "width": 1400,
+    "height": 700
+  },
+  {
+    "slug": "opel-corsa-black",
+    "localPath": "public/cars/generated/opel-corsa-black.webp",
+    "bytes": 44960,
+    "publicId": "joua-cars/generated-cards/opel-corsa-black",
+    "url": "https://res.cloudinary.com/tz3kpdsx/image/upload/v1795799856/joua-cars/generated-cards/opel-corsa-black.webp",
+    "width": 1400,
+    "height": 700
+  },
+  {
+    "slug": "opel-corsa-white",
+    "localPath": "public/cars/generated/opel-corsa-white.webp",
+    "bytes": 45452,
+    "publicId": "joua-cars/generated-cards/opel-corsa-white",
+    "url": "https://res.cloudinary.com/tz3kpdsx/image/upload/v1795799857/joua-cars/generated-cards/opel-corsa-white.webp",
+    "width": 1400,
+    "height": 700
+  },
+  {
+    "slug": "renault-clio-blue",
+    "localPath": "public/cars/generated/renault-clio-blue.webp",
+    "bytes": 54300,
+    "publicId": "joua-cars/generated-cards/renault-clio-blue",
+    "url": "https://res.cloudinary.com/tz3kpdsx/image/upload/v1795799858/joua-cars/generated-cards/renault-clio-blue.webp",
+    "width": 1400,
+    "height": 700
+  },
+  {
+    "slug": "renault-clio-grey",
+    "localPath": "public/cars/generated/renault-clio-grey.webp",
+    "bytes": 54980,
+    "publicId": "joua-cars/generated-cards/renault-clio-grey",
+    "url": "https://res.cloudinary.com/tz3kpdsx/image/upload/v1795799859/joua-cars/generated-cards/renault-clio-grey.webp",
+    "width": 1400,
+    "height": 724
+  }
+]

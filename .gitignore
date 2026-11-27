@@ -1,0 +1,14 @@
+node_modules/
+.next/
+*.tsbuildinfo
+AGENTS.md
+tmp-input-test.txt
+out/
+build/
+coverage/
+.vercel/
+.env
+.env.*
+!.env.example
+*.log
+drizzle/meta/

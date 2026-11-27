@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-11-26T19:59:59.577Z",
+  "vehicles": {
+    "dacia-sandero-black": [
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715817/joua-cars/dacia-sandero-black/dacia-sandero-black-03-front-left.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715818/joua-cars/dacia-sandero-black/dacia-sandero-black-02-front.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715819/joua-cars/dacia-sandero-black/dacia-sandero-black-01-rear.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715820/joua-cars/dacia-sandero-black/dacia-sandero-black-04-front-right.jpg"
+    ],
+    "dacia-logan-white": [
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715821/joua-cars/dacia-logan-white/dacia-logan-white-01-front-left.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715822/joua-cars/dacia-logan-white/dacia-logan-white-02-front.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715823/joua-cars/dacia-logan-white/dacia-logan-white-03-rear-right.jpg"
+    ],
+    "opel-corsa-black": [
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715823/joua-cars/opel-corsa-black/opel-corsa-black-02-front-left.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715824/joua-cars/opel-corsa-black/opel-corsa-black-03-front.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715825/joua-cars/opel-corsa-black/opel-corsa-black-01-rear.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715826/joua-cars/opel-corsa-black/opel-corsa-black-04-interior.jpg"
+    ],
+    "opel-corsa-white": [
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715827/joua-cars/opel-corsa-white/opel-corsa-white-03-front-right.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715828/joua-cars/opel-corsa-white/opel-corsa-white-02-front-left.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715829/joua-cars/opel-corsa-white/opel-corsa-white-01-rear.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715830/joua-cars/opel-corsa-white/opel-corsa-white-04-front.jpg"
+    ],
+    "renault-clio-blue": [
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715831/joua-cars/renault-clio-blue/renault-clio-blue-03-front-daylight.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715831/joua-cars/renault-clio-blue/renault-clio-blue-02-front-night.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715832/joua-cars/renault-clio-blue/renault-clio-blue-04-front-night.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715833/joua-cars/renault-clio-blue/renault-clio-blue-01-interior-driving.jpg"
+    ],
+    "renault-clio-grey": [
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715834/joua-cars/renault-clio-grey/renault-clio-grey-02-front-right.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715834/joua-cars/renault-clio-grey/renault-clio-grey-03-front-left.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715835/joua-cars/renault-clio-grey/renault-clio-grey-04-rear.jpg",
+      "https://res.cloudinary.com/tz3kpdsx/image/upload/f_auto,q_auto/v1795715836/joua-cars/renault-clio-grey/renault-clio-grey-01-interior.jpg"
+    ]
+  }
+}

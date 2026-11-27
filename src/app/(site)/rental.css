@@ -1,0 +1,271 @@
+.rental{--ink:#19251f;--paper:#f7f7f2;--accent:#dcf25b;background:var(--paper);color:var(--ink);font:16px/1.5 var(--font-manrope),"Manrope",Arial,Helvetica,sans-serif;min-height:100vh}
+.rental :is(h1,h2,h3,p){margin:0;color:inherit}.rental :is(h1,h2,h3){font-family:var(--font-oswald),"Oswald",Arial,sans-serif;text-transform:uppercase;letter-spacing:-.018em;line-height:1.04;font-weight:600}.rental h1{font-size:clamp(42px,5vw,80px)}.rental h2{font-size:clamp(28px,3vw,46px)}.rental a{color:inherit}
+.rent-nav,.rent-foot,.rent-section,.rent-hero{padding-inline:max(5vw,calc((100vw - 1280px)/2))}.rent-nav,.rent-foot,.rent-nav nav,.rent-brand,.rent-action,.rent-section-title,.rent-section-title a,.rent-car p{display:flex;align-items:center;gap:18px}.rent-nav{height:76px;background:white;justify-content:space-between}.rent-brand{font-weight:850;font-size:29px;letter-spacing:-2px;gap:8px}.rent-brand svg{color:#52642b}.rent-nav nav{gap:32px}.rent-nav a,.rent-foot a,.rent-car,.rent-section-title a{text-decoration:none}.rental .rent-action{border:0;border-radius:5px;background:var(--accent);color:var(--ink);padding:12px 18px;justify-content:center;font:600 15px/1.2 inherit;font-weight:650;cursor:pointer}
+.rent-hero{display:grid;grid-template-columns:1fr minmax(300px,390px);gap:6vw;align-items:center;padding-block:64px;background:linear-gradient(90deg,rgba(7,15,11,.86),rgba(7,15,11,.25)),url('/cars/Renault Clio - Grey/renault-clio-grey-03-front-left.jpg') center 54%/cover}.rent-headline{color:white}.rent-headline h1{font-size:clamp(54px,6.4vw,100px);line-height:.99}.rent-headline p{margin-top:24px;line-height:1.65}.rent-panel{background:white;color:var(--ink);padding:clamp(22px,2.5vw,38px);border:1px solid #dadfd4;border-radius:8px}.rent-panel h2{font-size:29px;margin-bottom:20px}.rent-panel>p{margin-bottom:16px}.rent-form fieldset{margin:0;padding:0;border:0;min-width:0}.rent-form label{display:grid;gap:5px;font-size:13px;font-weight:600;margin-bottom:13px}.rent-form :is(input,select,textarea){color:#18251e;background:#f8f9f6;border:1px solid #c9cfc6;border-radius:4px;padding:10px;width:100%;min-width:0;font:inherit;font-weight:400}.rent-dates{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rent-form .rent-action{width:100%;justify-content:space-between}.rent-back{background:none;border:0;text-decoration:underline;padding:10px 0;cursor:pointer}.rent-form summary{cursor:pointer;font-size:14px}
+.rent-section{padding-block:clamp(40px,5vw,80px)}.rent-section h1{margin:12px 0 30px}.rent-section-title,.rent-car p,.rent-foot{justify-content:space-between}.rent-grid,.rental .vehicle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}.rent-car{display:block;overflow:hidden;border:1px solid #d8ddd3;border-radius:6px;background:white}.rent-car>img{width:100%;aspect-ratio:1.65;display:block;object-fit:cover;object-position:center 58%}.rent-car>div{padding:20px}.rent-car h3{font-size:28px;margin:4px 0 18px}.rent-car small{color:#536356}.rent-car p{border-top:1px solid #dde0d9;padding-top:12px;font-size:14px}.rent-detail{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(290px,1fr);gap:5vw;align-items:start}.rent-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:28px}.rent-gallery a:first-child{grid-column:1/-1}.rent-gallery img{width:100%;height:100%;max-height:500px;object-fit:cover;border-radius:5px}.rent-foot{background:#19251f;color:white;padding-block:35px}.rental main{min-height:65vh}
+@media(max-width:760px){.rent-nav{height:auto;min-height:64px;flex-wrap:wrap;gap:8px;padding-block:10px}.rent-nav nav{gap:12px;font-size:14px}.rent-nav .rent-action{font-size:13px;padding:9px}.rent-hero,.rent-detail{grid-template-columns:1fr}.rent-hero{padding-block:36px;gap:25px}.rent-grid,.rental .vehicle-grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}.rent-foot{align-items:flex-start;flex-direction:column}.rent-section-title{align-items:baseline}.rent-headline p{margin-top:15px}}
+.fleet-offer{background:#fff;color:#092354;border:1px solid #eceff1;min-width:0;display:flex;flex-direction:column}
+.rental .fleet-offer>a{display:block;height:clamp(185px,19vw,230px);padding:14px 18px 8px;background:#fff!important;overflow:hidden}
+.fleet-offer>a img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.fleet-copy{padding:22px;flex:1;display:flex;flex-direction:column}
+.rental .fleet-copy h3{font-size:21px;letter-spacing:-.025em;line-height:1.3}
+.fleet-copy a{text-decoration:none}.fleet-copy small{color:#647489}
+.rental .fleet-note{display:flex;gap:5px;align-items:center;color:#24723d;font-size:14px;margin-top:8px}
+.fleet-copy ul{list-style:none;display:flex;flex-wrap:wrap;gap:16px;margin:18px 0 22px;padding:0}.fleet-copy li{display:flex;align-items:center;gap:6px}.fleet-copy li svg{color:#858a90}
+.fleet-price{display:flex;align-items:center;gap:4px;margin-top:auto}.fleet-price strong{font-size:23px}.rental .fleet-price a{background:#092354;color:white;margin-left:auto;padding:11px 23px}.fleet-price a:hover{background:#173e79}
+
+/* Shared component slots from the shadcn card and field patterns. */
+.rental {
+  --radius: .65rem;
+  --ring: #527541;
+  --border: #d6ded5;
+  --card: #fff;
+}
+.rental [data-slot="card"], .rental .rent-panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 4px);
+  overflow: hidden;
+  box-shadow: 0 2px 7px rgb(25 37 31 / 6%);
+}
+.rental .rent-panel {
+  position: relative;
+  overflow: visible;
+  z-index: 1;
+}
+.rental [data-slot="button"] {
+  border-radius: var(--radius);
+  min-height: 42px;
+  transition: background-color .15s, box-shadow .15s;
+}
+.rental [data-slot="button"]:disabled { opacity: .65; cursor: wait; }
+.rental .rent-form :is([data-slot="input"],select,textarea) {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 3px);
+  min-height: 42px;
+}
+.rental :is([data-slot="button"],[data-slot="input"],select,textarea):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.rental .fleet-price { padding-top: 14px; border-top: 1px solid var(--border); }
+.rental .rent-form [role="alert"] { color: #962f2f; margin-block: 10px; }
+
+/* Brand asset */
+.rental .rent-nav {
+  height: 82px;
+  background: #050606;
+  color: #fff;
+}
+.rental .rent-brand {
+  width: 180px;
+  height: 72px;
+  overflow: hidden;
+  gap: 0;
+}
+.rental .rent-brand img {
+  display: block;
+  width: 180px;
+  height: 90px;
+  object-fit: contain;
+}
+.rental .rent-nav nav a { color: #fff; }
+.rental .rent-nav .rent-action {
+  background: #e11e2b;
+  color: #fff;
+}
+.rental .rent-foot { background: #050606; }
+.rental .rent-foot .rent-brand { height: 90px; }
+@media (max-width: 760px) {
+  .rental .rent-nav { min-height: 78px; height: auto; padding-block: 4px; }
+  .rental .rent-brand, .rental .rent-brand img { width: 145px; height: 68px; }
+  .rental .fleet-offer>a { height: 190px; padding-inline: 14px; background:#fff!important; }
+}
+
+/* Joua Car clean interface */
+.rental {
+  --ink: #111513;
+  --muted: #6d756f;
+  --paper: #f4f5f2;
+  --surface: #ffffff;
+  --line: #e5e8e3;
+  --red: #d9202d;
+  --red-dark: #a9101b;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-manrope), "Manrope", Arial, Helvetica, sans-serif;
+}
+.rental :is(h1, h2, h3) { color: var(--ink); font-family: var(--font-oswald), "Oswald", Arial, sans-serif; font-weight: 600; letter-spacing: -.018em; text-transform: uppercase; }
+.rental em { color: var(--red); font-style: normal; }
+.rental .rent-nav { position: relative; z-index: 3; border-bottom: 1px solid #1d1f1d; box-shadow: 0 2px 16px rgb(0 0 0 / 18%); }
+.rental .rent-nav nav { font-size: 14px; font-weight: 650; }
+.rental .rent-nav nav a { opacity: .78; transition: opacity .2s; }
+.rental .rent-nav nav a:hover { opacity: 1; }
+.rental .rent-action,
+.rental [data-slot="button"] {
+  border-radius: 999px;
+  box-shadow: inset 0 2px 0 rgb(255 255 255 / 22%), inset 0 -4px 8px rgb(0 0 0 / 20%), 0 5px 0 rgb(0 0 0 / 18%), 0 8px 16px rgb(0 0 0 / 12%);
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.rental .rent-action:hover,
+.rental [data-slot="button"]:hover { transform: translateY(-2px); box-shadow: inset 0 2px 0 rgb(255 255 255 / 24%), inset 0 -4px 8px rgb(0 0 0 / 24%), 0 7px 0 rgb(0 0 0 / 18%), 0 12px 20px rgb(0 0 0 / 14%); }
+.rental .rent-action:active,
+.rental [data-slot="button"]:active { transform: translateY(3px); box-shadow: inset 0 3px 7px rgb(0 0 0 / 24%), 0 2px 0 rgb(0 0 0 / 18%); }
+.rental .rent-hero {
+  min-height: 620px;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 430px);
+  gap: clamp(32px, 7vw, 110px);
+  padding-block: clamp(55px, 8vw, 115px);
+  background: linear-gradient(90deg, rgb(8 10 9 / 90%) 0%, rgb(8 10 9 / 70%) 48%, rgb(8 10 9 / 20%) 100%), url('/cars/Renault Clio - Grey/renault-clio-grey-03-front-left.jpg') center / cover;
+}
+.rental .rent-headline { max-width: 660px; }
+.hero-kicker, .section-kicker { display: inline-flex; color: var(--red); font-size: 11px; letter-spacing: .16em; font-weight: 800; }
+.hero-kicker { color: #fff; opacity: .8; }
+.rental .rent-headline h1 { color: #fff; font-size: clamp(54px, 7vw, 100px); line-height: .93; margin-top: 20px; }
+.rental .rent-headline p { max-width: 470px; color: rgb(255 255 255 / 75%); font-size: 17px; margin-top: 24px; }
+.hero-points { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.hero-points span { display: inline-flex; align-items: center; gap: 7px; border: 1px solid rgb(255 255 255 / 20%); border-radius: 999px; padding: 8px 12px; color: #fff; font-size: 12px; }
+.rental .hero-form-panel { padding: 26px; border: 0; border-radius: 26px; box-shadow: 0 22px 55px rgb(0 0 0 / 28%); }
+.panel-heading { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 22px; }
+.panel-heading > span { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 50%; background: var(--red); color: #fff; font-size: 12px; font-weight: 800; }
+.panel-heading h2 { font-size: 26px; }
+.panel-heading p { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.rental .rent-section { padding-block: clamp(58px, 8vw, 108px); }
+.fleet-section { background: var(--paper); }
+.rental .rent-section-title { align-items: end; }
+.rental .rent-section-title h2 { margin-top: 8px; font-size: clamp(34px, 4vw, 56px); }
+.rental .rent-section-title > a { border-bottom: 1px solid var(--ink); padding-bottom: 4px; font-size: 14px; font-weight: 700; }
+.rental .rent-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 36px; }
+.rental .fleet-offer { border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 8px 25px rgb(17 21 19 / 5%); transition: transform .2s ease, box-shadow .2s ease; }
+.rental .fleet-offer:hover { transform: translateY(-5px); box-shadow: 0 18px 38px rgb(17 21 19 / 12%); }
+.rental .fleet-offer > a:first-child { overflow: hidden; border-radius: 24px 24px 0 0; background: #fff; }
+.rental .fleet-offer > a:first-child img { aspect-ratio: auto; transition: transform .35s ease; }
+.rental .fleet-offer:hover > a:first-child img { transform: scale(1.035); }
+.rental .fleet-copy { padding: 22px 23px 24px; }
+.rental .fleet-copy h3 { font-size: 24px; }
+.rental .fleet-copy h3 a { color: var(--ink); }
+.rental .fleet-copy > small { margin-top: 5px; }
+.rental .fleet-note { color: #2f7f43; font-size: 12px; font-weight: 700; }
+.rental .fleet-copy ul { gap: 7px; margin: 17px 0 24px; }
+.rental .fleet-copy li { min-width: 55px; border: 1px solid var(--line); border-radius: 12px; padding: 8px 9px; color: #4b544e; font-size: 13px; }
+.rental .fleet-copy li svg { width: 17px; color: #7a847d; }
+.rental .fleet-price strong { font-size: 20px; }
+.rental .fleet-price a { padding: 11px 21px; border-radius: 999px; background: var(--red); box-shadow: inset 0 2px 0 rgb(255 255 255 / 20%), inset 0 -4px 8px rgb(0 0 0 / 18%), 0 4px 0 var(--red-dark); }
+.rental .fleet-price a:hover { background: #ed2633; }
+.rental .rent-form { display: grid; gap: 8px; }
+.rental .rent-form label { gap: 7px; color: #4c5750; font-size: 12px; font-weight: 750; }
+.rental .rent-form :is([data-slot="input"], select, textarea) { min-height: 48px; border: 1px solid var(--line); border-radius: 15px; padding: 12px 14px; color: var(--ink); background: #f7f8f6; box-shadow: inset 0 2px 6px rgb(17 21 19 / 5%); }
+.rental .rent-form :is([data-slot="input"], select, textarea):focus { border-color: #9ca99e; box-shadow: inset 0 2px 6px rgb(17 21 19 / 5%), 0 0 0 3px rgb(217 32 45 / 12%); outline: 0; }
+.rental .date-range-field { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.rental .date-range-field label span { display: inline-flex; align-items: center; gap: 5px; }
+.rental .date-range-field label span svg { color: var(--red); }
+.rental .date-range-field { position: relative; align-items: start; z-index: 40; }
+.rental .date-picker-trigger { display: flex; width: 100%; min-width: 0; min-height: 48px; align-items: center; gap: 9px; border: 1px solid var(--line); border-radius: 15px; padding: 12px 14px; background: #f7f8f6; color: var(--muted); box-shadow: inset 0 2px 6px rgb(17 21 19 / 5%); cursor: pointer; text-align: left; }
+.rental .date-picker-trigger > svg { flex: 0 0 auto; color: var(--red); }
+.rental .date-picker-trigger > span { min-width: 0; overflow: hidden; font-size: 13px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.rental .date-picker-trigger.has-value { color: var(--ink); }
+.rental .date-picker-trigger:hover, .rental .date-picker-trigger.is-open { border-color: #9ca99e; background: #fff; box-shadow: inset 0 2px 6px rgb(17 21 19 / 5%), 0 0 0 3px rgb(217 32 45 / 12%); outline: 0; }
+.rental .date-picker-trigger.is-disabled, .rental .date-picker-trigger:disabled { cursor: not-allowed; opacity: .58; }
+.rental .date-picker-popover { position: absolute; z-index: 30; top: calc(100% + 10px); left: 0; width: min(360px, calc(100vw - 34px)); border: 1px solid var(--line); border-radius: 20px; padding: 16px; background: #fff; box-shadow: 0 20px 45px rgb(17 21 19 / 17%); }
+.rental .calendar-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
+.rental .calendar-header strong { color: var(--ink); font-size: 14px; font-weight: 800; text-transform: capitalize; }
+.rental .calendar-nav { display: grid; width: 32px; height: 32px; place-items: center; border: 1px solid var(--line); border-radius: 10px; background: #f7f8f6; color: var(--ink); cursor: pointer; }
+.rental .calendar-nav:hover { border-color: var(--red); color: var(--red); }
+.rental .calendar-weekdays, .rental .calendar-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.rental .calendar-weekdays { margin-bottom: 5px; color: var(--muted); font-size: 10px; font-weight: 800; text-align: center; text-transform: uppercase; }
+.rental .calendar-day { display: grid; min-width: 0; aspect-ratio: 1; place-items: center; border: 0; border-radius: 10px; background: transparent; color: var(--ink); font: 600 12px/1 var(--font-manrope), "Manrope", Arial, sans-serif; cursor: pointer; }
+.rental .calendar-day:hover:not(:disabled) { background: rgb(217 32 45 / 10%); color: var(--red); }
+.rental .calendar-day.is-outside { color: #a6ada7; }
+.rental .calendar-day.is-disabled { cursor: not-allowed; opacity: .32; }
+.rental .calendar-day.is-today { box-shadow: inset 0 0 0 1px rgb(217 32 45 / 45%); }
+.rental .calendar-day.is-in-range { border-radius: 0; background: rgb(217 32 45 / 10%); color: var(--red); }
+.rental .calendar-day.is-start, .rental .calendar-day.is-end { border-radius: 10px; background: var(--red); color: #fff; box-shadow: inset 0 -3px 6px rgb(126 0 12 / 42%); }
+.rental .calendar-hint { margin: 13px 1px 0; color: var(--muted); font-size: 11px; font-weight: 650; }
+.rental .rent-form .rent-action { width: 100%; min-height: 50px; margin-top: 7px; justify-content: space-between; background: var(--red); color: white; }
+.rental .rent-form details { margin-top: 5px; border-top: 1px solid var(--line); padding-top: 12px; }
+.rental .rent-form summary { color: var(--ink); font-size: 13px; font-weight: 700; cursor: pointer; }
+.rental .rent-back { border: 0; border-radius: 0; padding: 5px 0; background: transparent; color: var(--muted); box-shadow: none; font-size: 12px; justify-self: start; }
+.form-success { display: grid; gap: 8px; padding: 16px; border-radius: 16px; background: #eff8ef; color: #266638; }
+.form-success span { color: #52705a; font-size: 13px; }
+.about-section { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(35px, 7vw, 100px); align-items: center; background: #fff; }
+.about-copy h2, .faq-intro h2 { max-width: 530px; margin-top: 10px; font-size: clamp(35px, 4vw, 58px); }
+.about-copy > p { max-width: 520px; margin-top: 22px; color: var(--muted); line-height: 1.7; }
+.service-areas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; }
+.service-areas span { border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; color: #4f5b53; font-size: 12px; }
+.social-links { display: flex; gap: 12px; margin-top: 25px; }
+.social-links a { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); font-size: 13px; font-weight: 700; }
+.about-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 23px; color: var(--muted); font-size: 13px; }
+.about-contact a { color: var(--ink); font-weight: 800; text-decoration: none; }
+.map-card { overflow: hidden; border: 1px solid var(--line); border-radius: 26px; background: var(--paper); box-shadow: 0 15px 40px rgb(17 21 19 / 8%); }
+.map-card-heading { display: flex; align-items: center; gap: 8px; padding: 17px 20px; font-size: 13px; font-weight: 800; }
+.map-card-heading svg { color: var(--red); }
+.map-card iframe { display: block; width: 100%; height: 370px; border: 0; filter: grayscale(.35) contrast(.95); }
+.faq-section { display: grid; grid-template-columns: .8fr 1.2fr; gap: 8vw; }
+.faq-intro p { max-width: 330px; margin-top: 18px; color: var(--muted); }
+.faq-list details { border-top: 1px solid var(--line); padding: 20px 0; }
+.faq-list details:last-child { border-bottom: 1px solid var(--line); }
+.faq-list summary { display: flex; justify-content: space-between; gap: 20px; list-style: none; cursor: pointer; font-size: 17px; font-weight: 750; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary span { color: var(--red); font-size: 22px; font-weight: 400; }
+.faq-list details[open] summary span { transform: rotate(45deg); }
+.faq-list details p { max-width: 620px; padding-top: 13px; color: var(--muted); line-height: 1.65; }
+.rent-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 60px max(5vw,calc((100vw - 1280px)/2)); background: var(--ink); color: white; }
+.rent-cta h2 { margin-top: 8px; color: white; font-size: clamp(32px, 4vw, 52px); }
+.rent-cta .section-kicker { color: #fff; opacity: .6; }
+.rent-cta .rent-action { width: auto; background: var(--red); color: white; }
+@media (max-width: 860px) { .rental .rent-hero, .rental .about-section, .rental .faq-section { grid-template-columns: 1fr; } .rental .rent-hero { min-height: auto; } .rental .rent-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .faq-intro h2 { max-width: 650px; } }
+@media (max-width: 560px) { .rental .rent-nav nav { order: 3; width: 100%; justify-content: space-between; padding: 2px 0 7px; } .rental .rent-grid { grid-template-columns: 1fr; } .rental .rent-section-title { align-items: flex-start; gap: 14px; flex-direction: column; } .rental .rent-section-title > a { align-self: flex-start; } .rental .rent-cta { align-items: flex-start; flex-direction: column; } .rental .rent-cta .rent-action { width: 100%; } }
+
+.car-detail-page { max-width: 1280px; margin-inline: auto; }
+.detail-back { display: inline-flex; color: var(--muted); font-size: 13px; font-weight: 700; text-decoration: none; }
+.detail-heading { margin: 28px 0 34px; }
+.detail-heading h1 { margin-top: 9px; font-size: clamp(42px, 6vw, 76px); }
+.detail-content h2 { margin-top: 40px; font-size: 30px; }
+.detail-description { max-width: 680px; margin-top: 14px; color: var(--muted); line-height: 1.7; }
+.detail-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.detail-facts span { border: 1px solid var(--line); border-radius: 999px; padding: 8px 13px; color: #4f5b53; font-size: 13px; }
+.detail-features { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 20px 0 0; padding: 0; list-style: none; color: #4f5b53; font-size: 13px; }
+.detail-features li::before { content: "✓"; color: var(--red); font-weight: 800; margin-right: 6px; }
+.detail-panel { align-self: start; position: sticky; top: 24px; padding: 26px; border-radius: 26px; }
+.detail-panel h2 { margin-top: 9px; font-size: 29px; }
+.detail-price { margin: 10px 0 22px; color: var(--red); font-size: 18px; font-weight: 800; }
+.rent-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin: 0; }
+.rent-gallery-trigger { position: relative; display: block; min-width: 0; padding: 0; overflow: hidden; border: 0; border-radius: 17px; background: #eef0ec; cursor: zoom-in; }
+.rent-gallery-trigger:first-child { grid-column: 1 / -1; }
+.rent-gallery-trigger img { display: block; width: 100%; height: 100%; min-height: 130px; max-height: 520px; object-fit: cover; transition: transform .3s ease, filter .3s ease; }
+.rent-gallery-trigger:first-child img { min-height: 370px; }
+.rent-gallery-trigger:hover img { transform: scale(1.035); filter: brightness(.88); }
+.gallery-zoom-hint { position: absolute; right: 14px; bottom: 14px; display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 9px 12px; background: rgb(0 0 0 / 70%); color: #fff; font-size: 12px; font-weight: 750; pointer-events: none; }
+.yarl__root { --yarl__color_backdrop: rgb(5 6 6 / 96%); }
+.yarl__thumbnails_container { background: rgb(5 6 6 / 84%); }
+@media (max-width: 700px) {
+  .detail-panel { position: static; }
+  .rent-gallery-trigger:first-child img { min-height: 250px; }
+  .rent-gallery-trigger img { min-height: 90px; }
+  .gallery-zoom-hint { right: 9px; bottom: 9px; padding: 8px 10px; }
+}
+
+/* Buttons use an inset red depth effect without a grey drop shadow. */
+.rental :is(button, input, select, textarea) {
+  font: inherit;
+}
+.rental .rent-action,
+.rental [data-slot="button"],
+.rental .fleet-price a {
+  box-shadow: inset 0 2px 0 rgb(255 255 255 / 22%), inset 0 -5px 9px rgb(126 0 12 / 62%);
+}
+.rental .rent-action:hover,
+.rental [data-slot="button"]:hover,
+.rental .fleet-price a:hover {
+  box-shadow: inset 0 2px 0 rgb(255 255 255 / 24%), inset 0 -6px 11px rgb(126 0 12 / 68%);
+}
+.rental .rent-action:active,
+.rental [data-slot="button"]:active,
+.rental .fleet-price a:active {
+  box-shadow: inset 0 4px 10px rgb(92 0 8 / 72%);
+}
+.rental .rent-back {
+  box-shadow: none;
+}
+
